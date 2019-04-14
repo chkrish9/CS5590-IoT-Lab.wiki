@@ -1,5 +1,5 @@
 Team 3:  
-Chukka,Murali Krishna Sai - ID 2 - [Wiki page](https://github.com/chkrish9/CS5590-IoT-Lab/wiki/Lab2)    
+Chukka,Murali Krishna Sai - ID 2 - [Wiki page](https://github.com/chkrish9/CS5590-IoT-Lab/wiki/Lab3)    
 Ly,Sang Minh - ID 5 - [Wiki page](https://github.com/Sang-Ly/Lab-2/wiki/Lab-2)  
 Gulnoza Khakimova - ID 3 - [Wiki page](https://github.com/Gnkhakimova/CS5590-IoT/wiki/Lab-2) 
 
