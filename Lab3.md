@@ -27,7 +27,9 @@ The workflow for our Lab 3 were, we had to integrate many component together to 
 <a href="http://tinypic.com?ref=91do5g" target="_blank"><img src="http://i67.tinypic.com/91do5g.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 
 ### Circuit Diagram
-<a href="http://tinypic.com?ref=w8n9tv" target="_blank"><img src="http://i66.tinypic.com/w8n9tv.png" border="0" alt="Image and video hosting by TinyPic"></a>
+
+https://raw.githubusercontent.com/Gnkhakimova/CS5590-IoT/master/Labs/LAB-3/Documentation/introduction-to-esp8266-2.png
+
 We used this diagram to connect our WiFi Sensor to our Arduino.
 <a href="http://tinypic.com?ref=ngw0o0" target="_blank"><img src="http://i65.tinypic.com/ngw0o0.png" border="0" alt="Image and video hosting by TinyPic"></a>
 We used this diagram to connect our Light Sensor to our Arduino.
