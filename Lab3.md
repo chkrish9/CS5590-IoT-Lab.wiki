@@ -1,10 +1,10 @@
-### Video
-https://www.youtube.com/watch?v=ZC8c77nUO6s&feature=youtu.be
+Team 3:  
+Chukka,Murali Krishna Sai - ID 2 - [Wiki page](https://github.com/chkrish9/CS5590-IoT-Lab/wiki/Lab2)    
+Ly,Sang Minh - ID 5 - [Wiki page](https://github.com/Sang-Ly/Lab-2/wiki/Lab-2)  
+Gulnoza Khakimova - ID 3 - [Wiki page](https://github.com/Gnkhakimova/CS5590-IoT/wiki/Lab-2) 
 
-### Sources Code
-### Sang Ly - ID 5 -- WIKI
-https://github.com/Sang-Ly/Lab-3/blob/master/LAB_3.ino
-https://github.com/Sang-Ly/Lab-3/blob/master/Lab3.aia
+[Source Code](https://github.com/chkrish9/CS5590-IoT-Lab/tree/master/LAB-2)   
+[Video Link](https://github.com/chkrish9/CS5590-IoT-Lab/tree/master/LAB-3)     
 
 ### Introduction
 
